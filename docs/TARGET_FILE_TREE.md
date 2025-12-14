@@ -1,0 +1,97 @@
+# Target repo layout (when you start generating code)
+
+supplier-whatsapp-inbox/
+  README.md
+  package.json
+  .env.example
+  .gitignore
+
+  firebase/
+    firestore.rules
+    firestore.indexes.json
+    storage.rules
+
+  functions/
+    package.json
+    tsconfig.json
+    src/
+      index.ts
+      config.ts
+      lib/
+        auth.ts
+        http.ts
+        validators.ts
+        audit.ts
+        permissions.ts
+      modules/
+        orders/
+          orders.controller.ts
+          orders.service.ts
+          orders.repo.ts
+          orders.types.ts
+        substitutions/
+          substitutions.controller.ts
+          substitutions.service.ts
+          substitutions.repo.ts
+          substitutions.types.ts
+        packing/
+          packing.controller.ts
+          packing.service.ts
+        delivery/
+          delivery.controller.ts
+          delivery.service.ts
+        issues/
+          issues.controller.ts
+          issues.service.ts
+        messaging/
+          messaging.controller.ts
+          whatsapp.service.ts
+          templates.ts
+          webhook.controller.ts
+      db/
+        firestore.ts
+        storage.ts
+
+  packages/
+    shared/
+      package.json
+      src/
+        types/
+          index.ts
+          order.ts
+          product.ts
+          issue.ts
+          user.ts
+        constants/
+          orderStatus.ts
+          categories.ts
+          units.ts
+        validators/
+          zodSchemas.ts
+        utils/
+          format.ts
+
+  apps/
+    restaurant/
+      package.json
+      next.config.js
+      tsconfig.json
+      src/
+        app/...
+        components/...
+        lib/...
+        styles/globals.css
+
+    supplier/
+      package.json
+      next.config.js
+      tsconfig.json
+      src/
+        app/...
+        components/...
+        lib/...
+        styles/globals.css
+
+  scripts/
+    seed.ts
+    export-demo-data.ts
